@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub | Student & Community Learning Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>StudyHub</h1>
+      <span class="badge">🔥 Streak: <strong id="streak-count">0</strong></span>
+      <span class="badge">⭐ XP: <strong id="xp-count">0</strong></span>
+      <button id="theme-toggle-btn" class="btn-sm secondary" title="Toggle Dark Mode">🌙 Dark</button>
+    </div>
+
+    <div class="pomodoro-box">
+      <span class="timer-label">Focus Timer</span>
+      <span id="timer-display">25:00</span>
+      <div class="timer-controls">
+        <button id="start-timer-btn" class="btn-sm primary">Start</button>
+        <button id="reset-timer-btn" class="btn-sm secondary">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Section 1: Interactive Quiz & Flashcards -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Interactive Study Arena</h2>
+          <p class="subtitle">Switch between Multiple-Choice Quiz Mode & Flip Flashcards</p>
+        </div>
+
+        <div class="mode-switch">
+          <button id="mode-quiz-btn" class="mode-btn active">🎯 Quiz Mode</button>
+          <button id="mode-card-btn" class="mode-btn">🗂️ Flashcards</button>
+        </div>
+      </div>
+
+      <div class="tabs" id="subject-tabs">
+        <button class="tab active" data-subject="Programming">Programming</button>
+        <button class="tab" data-subject="English">English</button>
+        <button class="tab" data-subject="History">History</button>
+        <button class="tab" data-subject="Custom">My Cards</button>
+      </div>
+
+      <div class="study-box">
+        <div class="card-meta">
+          <span class="card-tag" id="card-lesson-tag">Lesson 1</span>
+          <span class="card-counter" id="card-counter">1 / 1</span>
+        </div>
+
+        <p id="question-text">Loading question...</p>
+
+        <div id="quiz-choices" class="choices-grid"></div>
+        <p id="quiz-feedback" class="feedback-text"></p>
+
+        <div id="flashcard-answer-box" class="answer-reveal hidden">
+          <span class="answer-label">Answer:</span>
+          <p id="flashcard-answer-text"></p>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button id="flip-btn" class="btn primary hidden">Flip Card</button>
+        <button id="shuffle-btn" class="btn secondary">🔀 Shuffle</button>
+        <button id="next-btn" class="btn primary">Next →</button>
+        <button id="toggle-add-btn" class="btn outline">+ Add Custom Question</button>
+      </div>
+
+      <form id="add-card-form" class="add-form hidden">
+        <h3>Create Your Own Quiz / Flashcard</h3>
+        <input type="text" id="new-question" placeholder="Question (required)" required />
+        <input type="text" id="new-answer" placeholder="Correct Answer (required)" required />
+        <input type="text" id="wrong-1" placeholder="Wrong Option 1 (optional)" />
+        <input type="text" id="wrong-2" placeholder="Wrong Option 2 (optional)" />
+        <input type="text" id="wrong-3" placeholder="Wrong Option 3 (optional)" />
+        <button type="submit" class="btn primary">Save to My Cards</button>
+      </form>
+    </section>
+
+    <!-- Section 2: Multilingual Community Glossary -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Multilingual Tech & Study Glossary</h2>
+          <p class="subtitle">Bridging language barriers across English, Arabic & Somali</p>
+        </div>
+      </div>
+
+      <input
+        type="text"
+        id="glossary-search"
+        class="search-input"
+        placeholder="🔍 Search any term in English, Arabic, or Somali..."
+      />
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>English</th>
+              <th>Arabic (العربية)</th>
+              <th>Somali (Af-Soomaali)</th>
+              <th>Tools</th>
+            </tr>
+          </thead>
+          <tbody id="glossary-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Abira Bashir • Solving Local Language & Study Barriers in Our Community</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
