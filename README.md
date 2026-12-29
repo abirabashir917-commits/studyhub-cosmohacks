@@ -1,6 +1,6 @@
 # StudyHub 📚🌍
 **Division:** High School | **Theme:** Solving a Local Problem in My School or Community  
-**Live Demo:** [https://github.io](https://github.io)
+**Live Demo:** https://abirabashir917-commits.github.io/studyhub-cosmohacks/
 
 ## About the Project
 **StudyHub** is a free, browser-based study and language-bridge web app created for high school students in Cairo and multilingual communities. As a student in the Egyptian Baccalaureate Programming track who regularly translates across **Somali, Arabic, and English**, I built StudyHub to give peers one distraction-free space to focus, test themselves on real coursework, and bridge technical vocabulary across languages—with zero sign-up required.
