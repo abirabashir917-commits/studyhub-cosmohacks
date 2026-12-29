@@ -80,7 +80,7 @@ const defaultQuestions = [
   { subject: "English", lesson: "Literary Devices", question: "What is the difference between a simile and a metaphor?", choices: ["A simile compares using 'like' or 'as'; a metaphor states one thing IS another", "A metaphor uses 'like' or 'as'; a simile never compares", "They are identical", "Similes only appear in non-fiction"], correctIndex: 0 },
   { subject: "History", lesson: "Historical Thinking", question: "What is a primary source in history?", choices: ["A modern textbook summary", "A firsthand record created during the era studied (e.g., letters, treaties)", "A later encyclopedia article", "A fictional movie"], correctIndex: 1 },
   { subject: "History", lesson: "Historical Context", question: "Why is historical context important when analyzing an event?", choices: ["It explains the political, social, and economic conditions surrounding the event", "It replaces evidence", "It only applies to modern tech", "It gives the page number"], correctIndex: 0 },
-  ,
+  
   // === EXTRA PROGRAMMING QUESTIONS (QUERO CHAPTERS 1–53) ===
   { subject: "Programming", lesson: "Lesson 1: Intro", question: "What is a program?", choices: ["A complete set of step-by-step instructions telling a computer how to solve a task", "A monitor screen", "A Wi-Fi router", "A website URL"], correctIndex: 0 },
   { subject: "Programming", lesson: "Lesson 2: Strings", question: "What is string concatenation in JavaScript?", choices: ["Joining two or more text strings together using +", "Dividing two numbers", "Deleting text from HTML", "Changing font size"], correctIndex: 0 },
